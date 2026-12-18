@@ -5,6 +5,136 @@ GitHub and the "What's new" section on the landing page, so write it for the per
 the app, not for the person who wrote the commit. From 0.1.1 the notes are published in
 Ukrainian and English, so both sections are kept here in step.
 
+## 0.1.6 — 2026-12-18
+
+### Українською
+
+- Звіти від наглядачів груп можна збирати й через Excel. В експорті для наглядача групи
+  тепер є вибір формату: файл для програми «Звіти групи» або таблиця Excel, яку наглядач
+  заповнить в Excel, LibreOffice, Numbers чи Google Таблицях. Таблиця сама підказує, де
+  бракує звіту чи годин піонера, а повертається через той самий «Імпорт звітів від
+  наглядача групи» з попереднім переглядом кожного звіту.
+- Файли для всіх груп одразу: оберіть «Усі групи» і папку — для кожної групи з вісниками
+  буде окремий файл.
+- Новий звіт «Підсумкові звіти»: поточна діяльність за останні 12 місяців для збору,
+  вісників, допоміжних, сталих і спеціальних піонерів, із підсумком і середнім. Можна
+  рахувати «Сумарно» або «Відправлено у філіал», як у TSWIN.
+- Місяць тепер рахується за тим, ким вісник був саме в тому місяці. Якщо когось
+  призначили піонером у березні, його попередні місяці лишаються в рядку вісників, і
+  вже відправлені цифри за рік не змінюються. Підсумкові звіти враховують лише закриті
+  місяці.
+- Новому віснику можна вказати, що він перейшов з іншого збору, — дату й звідки. Списки
+  відсутніх звітів і кількість вісників за минулі місяці тепер враховують, хто був у
+  зборі саме тоді: хто прийшов у березні, не значиться без звіту за січень, а хто пішов —
+  не зникає зі списку за попередні місяці.
+- Картки S-21 можна друкувати, як вимагає інструкція: окремо сталих і спеціальних
+  піонерів та місіонерів у полі, окремо всіх інших активних вісників і окремо неактивних.
+  Порядок «Як в інструкції» розкладає все в одному файлі в тій самій послідовності.
+- Звіти контактів на випадок надзвичайних ситуацій, телефонів і адрес оформлено
+  охайніше: картка на кожного вісника, кому телефонувати — одразу видно.
+- У звітах з'явився пошук за іменем, телефоном чи адресою і лічильник записів.
+- Список вісників пам'ятає пошук, фільтри, порядок і групу, поки відкрите вікно.
+- На сторінці вісника «Друкувати картку» відкриває попередній перегляд друку. На
+  екрані можна показати й попередній службовий рік; надрукована картка, як і офіційний
+  бланк, містить обидва роки.
+- Повідомлення «Збережено» більше не закриває кнопки збереження в панелі введення звітів.
+- «Список вісників збору по групах» для дошки має повний заголовок, як на бланку.
+
+### English
+
+- Group overseers can now return reports through Excel too. The overseer's export offers
+  a choice of format: the file for the "Group reports" app, or a spreadsheet the overseer
+  fills in with Excel, LibreOffice, Numbers or Google Sheets. The sheet flags a missing
+  report or a pioneer without hours as it is filled in, and comes back through the same
+  "Import reports from a group overseer", with every report shown before it is saved.
+- Files for every group at once: choose "All groups" and a folder, and each group with
+  publishers gets a file of its own.
+- A new report, "Summary reports": the last 12 months of activity for the congregation,
+  publishers, auxiliary, regular and special pioneers, with totals and averages. It counts
+  either in total or as sent to the branch, as TSWIN does.
+- A month is now counted under what the publisher was in that month. Someone appointed a
+  pioneer in March keeps their earlier months in the publishers' row, so a year's figures
+  no longer change after they were sent. The summary reports count closed months only.
+- A new publisher can be recorded as having moved in from another congregation, with the
+  date and where from. Missing reports and head counts for past months now go by who was
+  in the congregation at the time: someone who arrived in March is not missing January,
+  and someone who left no longer vanishes from earlier months.
+- S-21 cards can be printed the way the instructions ask: regular and special pioneers
+  and field missionaries, then all other active publishers, then the inactive, each on its
+  own. The "As in the instructions" order lays everything out in that sequence in one file.
+- The emergency contacts, phone and address reports are laid out more clearly: a card per
+  publisher, with who to call at a glance.
+- Reports can be searched by name, phone or address, and show how many rows they hold.
+- The Publishers list keeps its search, filters, order and group while the window is open.
+- On a publisher's page, "Print card" opens the print preview. The previous service year
+  can be shown on screen; the printed card carries both years, as the official form does.
+- The "Saved" message no longer covers the Save buttons in the report-entry panel.
+- The notice-board list of field service groups carries the form's full heading.
+
+## 0.1.5 — 2026-11-12
+
+### Українською
+
+- Контакти на випадок надзвичайних ситуацій тепер можна збирати через наглядачів груп.
+  У звіті «Контакти на випадок надзвичайних ситуацій — бланки» поруч із PDF є кнопка
+  «Excel для наглядача групи»: файл містить усіх вісників групи та контакти, які вже є в
+  програмі. Наглядач перевіряє й доповнює його, а секретар завантажує заповнений файл
+  назад і перед збереженням бачить для кожного вісника, що було і що прийшло.
+- Цей файл містить номери телефонів, тож перед кожним експортом програма показує
+  попередження про конфіденційність. Назад приймається лише файл, створений у цій базі
+  даних, і лише для тих вісників і контактів, які в ньому були.
+- Для кожного контакту можна вказати, ким він доводиться вісникові — «мама», «бабуся»,
+  «сусід». Один спільний контакт може бути мамою для одного і бабусею для іншого.
+- Новий звіт «Сторонні контакти»: кожен контакт один раз, з телефонами і списком осіб,
+  для яких він указаний. Звідти спільний контакт виправляється один раз для всіх.
+- Імпорт з Excel: адреси, телефони, ел. пошту, дати й примітки можна взяти з будь-якої
+  власної таблиці. Програма сама вгадує, що в якій колонці, а ви можете це виправити.
+  Імпорт лише доповнює вісників, які вже є в програмі, і нікого не створює; ім'я, яке
+  підходить кільком людям, ви зіставляєте вручну.
+- Новий звіт «Групи служіння — для дошки»: кольоровий альбомний аркуш, щоб повісити на
+  дошку оголошень.
+- На екрані «Вісники» можна вибрати групу або «Без групи». Якщо сортувати за групою,
+  список ділиться на групи з наглядачем і кількістю вісників.
+- Майже кожну таблицю тепер можна сортувати, натиснувши на заголовок колонки; третє
+  натискання повертає початковий порядок. Друк і CSV звітів зберігають свій порядок.
+  Заголовок таблиці у звіті лишається видно під час прокручування.
+- Тема оформлення: світла, темна або як у системі — у «Налаштуваннях».
+- Звіти, якими ви користуєтеся найчастіше, можна позначити зірочкою.
+- Картка вісника показує, скільки років минуло від хрещення.
+- Звіт «Адреси» перейменовано на «Адреси вісників».
+
+### English
+
+- Emergency contacts can now be collected through group overseers. The report
+  "Emergency contacts — forms" has an "Excel for the group overseer" button beside the
+  PDF: the file holds every publisher in the group and the contacts already on file.
+  The overseer checks and completes it, and when the secretary loads the filled-in file
+  back, each publisher's contacts are shown as held and as returned before anything is
+  saved.
+- That file carries phone numbers, so the privacy warning is shown before every export.
+  Only a file created by this database is taken back, and only for the publishers and
+  contacts that were on it.
+- Each contact can say how it is related to the publisher — mother, grandmother,
+  neighbour. One shared contact can be a mother to one person and a grandmother to the
+  next.
+- A new report, "Third-party contacts", lists each contact once with its phones and the
+  people it is listed for, and a shared contact can be corrected there once for everyone.
+- Import from Excel: addresses, phones, email, dates and notes can come from any
+  spreadsheet of your own. The app guesses which column is which and lets you correct
+  it. It only fills in publishers already on file and creates no one; a name that fits
+  several people is matched by hand.
+- A new report, "Field service groups — notice board": a colour landscape sheet to pin on the
+  notice board.
+- The Publishers screen can be narrowed to one group, or to people in none. Sorted by
+  group, the list breaks into groups with their overseer and head count.
+- Nearly every table now sorts by clicking a column heading; a third click restores the
+  original order. Printed and CSV reports keep their own order. A report's column
+  headings stay in view while it scrolls.
+- Appearance: light, dark, or following the system — in Settings.
+- The reports you use most can be starred.
+- A publisher's page shows how many years have passed since baptism.
+- The "Addresses" report is renamed "Publisher addresses".
+
 ## 0.1.4 — 2026-10-06
 
 ### Українською
